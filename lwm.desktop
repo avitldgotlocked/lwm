@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=lwm
+Comment=Light Window Manager
+Exec=lwm
+TryExec=lwm
+Type=XSession
